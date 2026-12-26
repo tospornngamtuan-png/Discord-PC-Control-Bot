@@ -1,0 +1,15 @@
+# Secrets
+.env
+config.txt
+**/config.txt
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Build files
+build/
+dist*/
+*.spec
